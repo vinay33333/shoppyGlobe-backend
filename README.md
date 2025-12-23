@@ -30,7 +30,7 @@ Version Control: Git and GitHub
 Setup Instructions:
 
 Step 1: Clone the Repository  
-git clone <PASTE_YOUR_GITHUB_REPO_LINK_HERE>  
+git clone https://github.com/vinay33333/shoppyGlobe-backend.git
 cd shoppyglobe-backend  
 
 Step 2: Install Dependencies  
@@ -112,4 +112,4 @@ Backend Developer – Node.js and MongoDB
 GitHub Repository:
 
 Repository Link:  
-<PASTE_YOUR_GITHUB_REPO_LINK_HERE>
+https://github.com/vinay33333/shoppyGlobe-backend.git
